@@ -22,6 +22,13 @@ export const metadata: Metadata = withSocial("/resources", {
 
 const featured = [
   {
+    type: "Brochure",
+    title: "Transparency Disclosure Services",
+    href: "/resources/documents/eunomia-transparency-disclosure-services-brochure.pdf",
+    image: "/eunomia-workflow.png",
+    icon: FileText,
+  },
+  {
     type: "Illustrative case study",
     title: europeanLaunchCaseStudy.title,
     href: europeanLaunchCaseStudy.path,
