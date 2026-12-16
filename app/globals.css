@@ -495,25 +495,34 @@ footer{gap:50px}.footer-details{max-width:900px;display:flex;justify-content:fle
 .standalone-resource-body li{margin-bottom:10px}
 .standalone-resource-body blockquote{border-left:4px solid var(--orange);padding-left:24px;margin-left:0;color:#596259}
 
-.phase-iii-article-body > p {
+.resource-article-prose > p {
   margin-block: 0 1em;
 }
 
-.phase-iii-article-body > h2 {
+.resource-article-prose > h2,
+.resource-article-prose > h3 {
   margin-block: 1.5em 0.55em;
 }
 
-.phase-iii-article-body > ul {
+.resource-article-prose > ul {
   list-style: disc outside;
   margin-block: 0 1.15em;
   padding-inline-start: 1.5em;
 }
 
-.phase-iii-article-body > ul > li {
+.resource-article-prose > ol {
+  list-style: decimal outside;
+  margin-block: 0 1.15em;
+  padding-inline-start: 1.5em;
+}
+
+.resource-article-prose > ul > li,
+.resource-article-prose > ol > li {
   margin-block: 0;
 }
 
-.phase-iii-article-body > ul > li + li {
+.resource-article-prose > ul > li + li,
+.resource-article-prose > ol > li + li {
   margin-block-start: 0.45em;
 }
 
