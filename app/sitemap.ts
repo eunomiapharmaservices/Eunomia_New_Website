@@ -88,7 +88,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return path.startsWith("/resources/") && slug in enhancements ? enhancements[slug as keyof typeof enhancements].updated : undefined;
   };
   const englishEntries: MetadataRoute.Sitemap = [
-    ...practicalResources.map(({ slug }) => ({ url: `${base}/resources/${slug}`, lastModified: "2026-09-30" })),
+    ...practicalResources.map(({ slug, dateUpdated }) => ({ url: `${base}/resources/${slug}`, lastModified: dateUpdated ?? "2026-09-30" })),
     ...routes.map((path) => ({ url: base + path, lastModified: pageUpdated[path] ?? resourceUpdated(path) })),
     ...ukServicePages.map(({ slug }) => ({ url: `${base}${UK_SERVICE_BASE}/${slug}`, lastModified: pageUpdated[`${UK_SERVICE_BASE}/${slug}`] ?? ukServicePagesUpdated })),
     ...markets.map(({ slug }) => ({ url: `${base}/markets/${slug}`, lastModified: marketsUpdated })),
