@@ -495,6 +495,12 @@ footer{gap:50px}.footer-details{max-width:900px;display:flex;justify-content:fle
 .standalone-resource-body li{margin-bottom:10px}
 .standalone-resource-body blockquote{border-left:4px solid var(--orange);padding-left:24px;margin-left:0;color:#596259}
 
+.standalone-resource-header .uk-transparency-article-title {
+  font-size: clamp(2rem, 3.6vw, 2.75rem);
+  line-height: 1.16;
+  letter-spacing: -.025em;
+}
+
 .resource-article-prose > p {
   margin-block: 0 1em;
 }

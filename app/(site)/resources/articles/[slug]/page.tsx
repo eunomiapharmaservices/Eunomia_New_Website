@@ -159,7 +159,10 @@ export default async function ResourceArticle({
             Eunomia perspective · {article.date.slice(0, 10)}
             {cats.length > 0 && <> · {cats.map((c, i) => <span key={c.slug}>{i > 0 && ", "}<a href={`/resources/category/${c.slug}`}>{c.name}</a></span>)}</>}
           </p>
-          <h1 dangerouslySetInnerHTML={{ __html: article.title }} />
+          <h1
+            className={slug === UK_TRANSPARENCY_SLUG ? "uk-transparency-article-title" : undefined}
+            dangerouslySetInnerHTML={{ __html: article.title }}
+          />
         </header>
         {enhancement && <div className="standalone-resource-body"><EditorialSummary entry={enhancement} /></div>}
         <div
