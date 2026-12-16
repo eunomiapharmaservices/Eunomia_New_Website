@@ -6,8 +6,11 @@ export const PHASE_III_SLUG = "phase-iii-pharma-compliance-commercialisation-rea
 export const PHASE_III_PATH = "/phase-iii-pharma-compliance-commercialisation-readiness";
 export const PHASE_III_IMAGE = "/phase-iii-commercial-compliance.webp";
 
+export const UK_TRANSPARENCY_SLUG = "uk-transparency-reporting-guidance-pharma-medtech";
+
 export function articlePath(slug: string) {
   if (slug === ARTICLE_50_SLUG) return ARTICLE_50_PATH;
   if (slug === PHASE_III_SLUG) return PHASE_III_PATH;
+  if (slug === UK_TRANSPARENCY_SLUG) return `/${slug}`;
   return `/resources/articles/${slug}`;
 }

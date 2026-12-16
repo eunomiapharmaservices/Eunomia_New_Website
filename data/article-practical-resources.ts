@@ -22,6 +22,7 @@ const fmv: Resource = {
 
 // Deliberate topic matches; unrelated articles retain their existing checklist.
 export const articlePracticalResources: Record<string, Resource> = {
+  "uk-transparency-reporting-guidance-pharma-medtech": disclosure,
   "automate-hcp-engagement-approvals": fmv,
   "what-makes-healthcare-compliance-training-effective": training,
   "compliance-training-beyond-the-code": training,
