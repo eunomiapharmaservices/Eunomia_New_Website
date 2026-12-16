@@ -496,8 +496,9 @@ footer{gap:50px}.footer-details{max-width:900px;display:flex;justify-content:fle
 .standalone-resource-body blockquote{border-left:4px solid var(--orange);padding-left:24px;margin-left:0;color:#596259}
 
 .standalone-resource-header .uk-transparency-article-title {
-  font-size: clamp(2rem, 3.6vw, 2.75rem);
-  line-height: 1.16;
+  max-width: none;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  line-height: 1.2;
   letter-spacing: -.025em;
 }
 
